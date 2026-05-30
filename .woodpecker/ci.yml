@@ -1,0 +1,11 @@
+when:
+  event: [push, pull_request, manual]
+
+steps:
+  validate:
+    image: alpine:3.22
+    commands:
+      - apk add --no-cache bash shellcheck
+      - bash -n demux.sh
+      - shellcheck demux.sh
+      - test -s README.md
