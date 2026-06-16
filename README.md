@@ -21,8 +21,8 @@ brew install ffmpeg
 3. Run:
 
 ```
-chmod +x demux_mp4.sh
-./demux_mp4.sh /full/path/to/your_video.mp4
+chmod +x demux.sh
+./demux.sh /full/path/to/your_video.mp4
 ```
 
 ## Output
@@ -32,5 +32,3 @@ A folder named `<video>_demuxed` will be created containing:
 - video_video_0.mp4
 - video_video_1.mp4
 - audio_audio_0.m4a
-
-Save and exit.
